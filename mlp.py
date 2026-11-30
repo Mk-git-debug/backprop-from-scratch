@@ -63,6 +63,7 @@ class MLP:
         db = [None] * L
 
         dZ = (self.As[-1] - y) / m
+        #dZ = dA
 
         for l in reversed(range(L)):
             dW[l] = self.As[l].T @ dZ
